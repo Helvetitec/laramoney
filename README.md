@@ -41,5 +41,6 @@ protected $fillable = [
 
 protected $casts = [
     'price' => LaraMoneySimpleCast::class, //Will automatically set the 'currency' field as well
+    'nullable_price' => NullableLaraMoneySimpleCast::class, //Will do the same as the simple cast, but can be NULL
 ];
 ```
